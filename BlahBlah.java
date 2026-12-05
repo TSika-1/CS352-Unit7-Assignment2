@@ -22,7 +22,7 @@ public class BlahBlah {
 	private static final int TOP_COUNT = 5;
 
 	public static void main(String[] args) {
-		String fileName = args.length > 0 ? args[0] : "sample.txt";
+		String fileName = args.length > 0 ? args[0] : "pg1342.txt";
 		try {
 			// Read the file ONCE into a list so file I/O is not part of the timing.
 			List<String> words = readWords(fileName);
